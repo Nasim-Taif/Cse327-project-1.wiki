@@ -1,1 +1,1 @@
-[SRS pdf](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/SRS%20g-5.pdf)
+[SRS pdf](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/SRS%20-group-5.pdf)

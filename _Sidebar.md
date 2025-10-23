@@ -5,4 +5,4 @@
 * [Meeting Minutes -1 ](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/Metting-1_Metting_minutes%20.pdf)
 * [Coding Standard](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/Coding%20Standard.pdf)
 * [Documentation Tool](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/documentation%20tool.pdf)
-* [SRC PDF](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/SRS%20-group-5.pdf)
+* [SRS PDF](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/SRS%20-group-5.pdf)

@@ -2,7 +2,7 @@
 ## TurfMate - Game Hall Booking System 
 * [Team Details](https://github.com/Nasim-Taif/Cse327-project-1/wiki/Team-Details)
 * [Coding Standard](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/Coding%20Standard.pdf)
-* [Documentation Tool](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/documentation%20tool.pdf)
+* [Documentation Tool](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/Documentation%20Tool.pdf)
 * [Architectural Design](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/Architectural-Design.pdf)
 * [SRS PDF](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/SRS%20-group-5.pdf)
 * [Meeting Agenda -1 ](https://github.com/Nasim-Taif/Cse327-project-1/blob/main/Docments/Metting-1_Meeting_Agenda.pdf)

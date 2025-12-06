@@ -1,0 +1,1 @@
+[meeting Minutes 2](https://github.com/Nasim-Taif/Cse327-project-1/blob/taif/Docments/Meeting%20Minutes-2.docx)

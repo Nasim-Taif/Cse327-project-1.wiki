@@ -1,0 +1,1 @@
+[Architectural Design](https://github.com/Nasim-Taif/Cse327-project-1/blob/taif/Docments/Architectural-Design.pdf)
